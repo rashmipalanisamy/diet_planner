@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Personalized Diet Plan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h2>Simple Personalized Diet Plan</h2>
+  <form id="bmiForm">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="number" id="age" placeholder="Age" required>
+    <input type="number" id="weight" placeholder="Weight (kg)" required>
+    <input type="number" id="height" placeholder="Height (cm)" required>
+    <select id="preference">
+      <option value="Balanced">Balanced</option>
+      <option value="Vegetarian">Vegetarian</option>
+      <option value="Keto">Keto</option>
+      <option value="Vegan">Vegan</option>
+    </select>
+    <button type="submit">Get Diet Plan</button>
+    <button type="button" onclick="showWeeklyRoutine()">View Diet Routine</button>
+    <button type="button" onclick="window.location.href='index.html'">Logout</button>
+  </form>
+
+  <div id="result"></div>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

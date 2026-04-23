@@ -1,0 +1,106 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body Styling */
+body {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* Headings */
+h1, h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Forms */
+form {
+  background: #ffffffdd;
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin: 15px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+form h2 {
+  margin-bottom: 15px;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 10px 15px;
+  margin: 10px 0 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #4b0082;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  background-color: #6a0dad;
+}
+
+/* Result Display */
+#result {
+  max-width: 700px;
+  width: 90%;
+  background: #fff;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  color: #333;
+}
+
+#result h3, #result h4 {
+  margin-bottom: 10px;
+}
+
+#result ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+#result li {
+  margin-bottom: 8px;
+}
+
+#result ol {
+  padding-left: 20px;
+}
+
+@media (max-width: 500px) {
+  form {
+    padding: 20px;
+    width: 90%;
+  }
+
+  button {
+    font-size: 15px;
+  }
+}
